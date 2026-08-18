@@ -1,4 +1,4 @@
-        # HISTÓRIA
+        #HISTÓRIA
 
    <p>A história do Peru é marcada pelo desenvolvimento de importantes civilizações que existiram antes do surgimento do Império Inca. Entre as principais culturas pré-incas destacam-se Chavín, Nazca, Paracas, Chimú e Tiahuanaco, que contribuíram significativamente para a formação cultural e social da região. A cultura Chavín, considerada uma das mais antigas do território peruano, desenvolveu-se entre aproximadamente 1000 a.C. e 250 a.C., tendo como principal centro a cidade de Chavín de Huántar. </p>
   <p>Com o passar dos séculos, diversas sociedades foram integradas ao Império Inca, que se tornou a maior civilização da América do Sul antes da chegada dos europeus. Após a conquista espanhola, o Peru passou por profundas transformações políticas, sociais e culturais, até alcançar sua independência e formar a atual República Peruana.  </p>
