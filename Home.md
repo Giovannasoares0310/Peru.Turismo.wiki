@@ -1,0 +1,28 @@
+        **HISTÓRIA**
+
+  A história do Peru é marcada pelo desenvolvimento de importantes civilizações que existiram antes do surgimento do Império Inca. Entre as principais culturas pré-incas destacam-se Chavín, Nazca, Paracas, Chimú e Tiahuanaco, que contribuíram significativamente para a formação cultural e social da região. A cultura Chavín, considerada uma das mais antigas do território peruano, desenvolveu-se entre aproximadamente 1000 a.C. e 250 a.C., tendo como principal centro a cidade de Chavín de Huántar.
+ Com o passar dos séculos, diversas sociedades foram integradas ao Império Inca, que se tornou a maior civilização da América do Sul antes da chegada dos europeus. Após a conquista espanhola, o Peru passou por profundas transformações políticas, sociais e culturais, até alcançar sua independência e formar a atual República Peruana.
+
+	**Incas**
+  Os incas foram a civilização mais importante da região andina e formaram o maior império da América do Sul antes da chegada dos europeus. Surgido por volta do ano 1200 d.C., o Império Inca teve sua capital na cidade de Cusco, localizada na atual região do Peru. A partir dessa cidade, os governantes incas expandiram seu domínio por um território de mais de 4.000 quilômetros, abrangendo áreas que atualmente pertencem ao Peru, Equador, Bolívia, Chile, Argentina e Colômbia.
+  Segundo a tradição inca, os fundadores do império foram Manco Cápac e Mama Ocllo, enviados pelo deus Sol para organizar e civilizar os povos da região. Embora essa história faça parte da mitologia inca, ela demonstra a importância da religião para essa civilização.
+  Os incas possuíam uma organização política altamente centralizada. O governante supremo era chamado de Sapa Inca, considerado um representante divino na Terra. A sociedade era organizada de forma hierárquica, com nobres, sacerdotes, militares, artesãos e agricultores desempenhando funções específicas.
+A economia era baseada principalmente na agricultura. Utilizando avançadas técnicas de cultivo em terraços construídos nas montanhas andinas, os incas produziam milho, batata, feijão e quinoa. Além disso, criavam lhamas e alpacas, utilizadas como meio de transporte, fonte de lã e alimento.
+  Outro aspecto notável dessa civilização foi sua engenharia. Os incas construíram extensas redes de estradas que ligavam diferentes regiões do império, facilitando a comunicação e o transporte. Também ergueram impressionantes construções de pedra, como a cidade de Machu Picchu, considerada atualmente um dos maiores patrimônios históricos da humanidade.
+  Quando os espanhóis chegaram à América, em 1532, o Império Inca enfrentava uma guerra civil entre os irmãos Atahualpa e Huáscar pela sucessão do trono. Esse conflito enfraqueceu o império e contribuiu para sua conquista pelos europeus.
+
+	**Conquista Espanhola**
+  A conquista do Império Inca teve início em 1532, quando o explorador espanhol Francisco Pizarro chegou ao território peruano acompanhado de um pequeno grupo de soldados. Apesar da inferioridade numérica, os espanhóis encontraram o império enfraquecido pela guerra civil e aproveitaram essa situação para avançar sobre os territórios incas.
+  O principal acontecimento desse período ocorreu na cidade de Cajamarca, onde o imperador Atahualpa foi capturado pelos espanhóis. Mesmo oferecendo uma enorme quantidade de ouro e prata como resgate, ele acabou sendo executado em 1533.
+  Após a morte de Atahualpa, os espanhóis conquistaram importantes cidades do império, incluindo Cusco, antiga capital inca. Em 1535, Francisco Pizarro fundou a cidade de Lima, que se tornou o principal centro administrativo da região.
+  Com a consolidação do domínio espanhol, foi criado o Vice-Reino do Peru, uma das mais importantes divisões administrativas da América Espanhola. Durante esse período, ocorreram profundas transformações culturais, políticas e religiosas, marcadas pela imposição do catolicismo e pela exploração econômica das riquezas locais.
+  Apesar do domínio espanhol, diversas revoltas indígenas aconteceram ao longo dos séculos. A mais importante foi liderada por Tupac Amaru II, no século XVIII, tornando-se um símbolo da resistência contra a colonização.
+  Nesse período ocorreram intensas campanhas de evangelização e diversas revoltas indígenas, destacando-se a liderada por Tupac Amaru II, no século XVIII.
+
+	**República Peruana**
+  A independência do Peru foi proclamada em 28 de julho de 1821 por José de San Martín, importante líder das lutas pela libertação da América do Sul. Entretanto, a independência só foi consolidada definitivamente em 1824, após as vitórias das forças lideradas por Simón Bolívar e Antonio José de Sucre contra os exércitos espanhóis.
+  Com o fim do domínio colonial, iniciou-se a República Peruana. Os primeiros anos foram marcados por dificuldades políticas e econômicas, uma vez que o novo país precisava organizar suas instituições e definir sua forma de governo.
+  Ao longo do século XIX, o Peru enfrentou disputas internas e conflitos externos, incluindo a Guerra do Pacífico, travada contra o Chile entre 1879 e 1884. O conflito trouxe importantes perdas territoriais e econômicas para o país.
+  Durante o século XX, o Peru passou por períodos alternados de crescimento econômico, governos democráticos e regimes autoritários. Nas últimas décadas, o país tem buscado fortalecer suas instituições, ampliar o desenvolvimento econômico e preservar o rico patrimônio histórico e cultural herdado das civilizações andinas.
+  Atualmente, o Peru é reconhecido internacionalmente por sua diversidade cultural, sua importância histórica e por abrigar alguns dos sítios arqueológicos mais importantes do mundo, como Machu Picchu e as Linhas de Nazca.
+
