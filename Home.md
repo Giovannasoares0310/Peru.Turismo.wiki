@@ -28,10 +28,6 @@ A economia era baseada principalmente na agricultura. Utilizando avançadas téc
 
 #	CULTURA
 
-<p>A cultura peruana é uma das mais ricas e diversificadas da América do Sul. Ela foi formada pela união das tradições dos povos indígenas andinos, especialmente dos incas, com os costumes trazidos pelos colonizadores espanhóis a partir do século XVI. Ao longo dos séculos, essa herança cultural também recebeu influências africanas, asiáticas e europeias, resultando em uma identidade única que pode ser observada nas artes, na culinária, na música, na religião e nos costumes da população.</p>
-<p>O Peru é considerado um país multicultural, pois abriga diferentes grupos étnicos e comunidades espalhadas pelas regiões da costa, da Cordilheira dos Andes e da Floresta Amazônica. Cada uma dessas áreas desenvolveu características próprias, contribuindo para a grande diversidade cultural do país. Essa riqueza cultural é reconhecida internacionalmente e constitui um dos principais patrimônios da nação peruana.</p>
-<p>As tradições culturais peruanas são preservadas por meio de festivais, celebrações religiosas, danças típicas, músicas tradicionais, artesanato e manifestações folclóricas. Muitas dessas práticas possuem origem pré-colombiana e continuam presentes no cotidiano da população, demonstrando a forte ligação dos peruanos com sua história e suas raízes ancestrais.</p>
-
 ##	Idioma
 
 <p>O idioma mais falado no Peru é o espanhol, utilizado pela maior parte da população em escolas, órgãos públicos, meios de comunicação e atividades econômicas. A presença da língua espanhola é resultado do processo de colonização iniciado pelos europeus no século XVI, que trouxe profundas transformações para a sociedade peruana.</p>
