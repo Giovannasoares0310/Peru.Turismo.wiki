@@ -34,6 +34,31 @@ A economia era baseada principalmente na agricultura. Utilizando avançadas téc
 <p>Entretanto, o Peru possui uma grande diversidade linguística herdada dos povos indígenas. Entre as línguas nativas mais importantes destacam-se o quíchua (quéchua), idioma utilizado pelos incas e ainda amplamente falado nas regiões andinas, e o aimará, predominante em comunidades próximas ao Lago Titicaca. Essas línguas representam um importante patrimônio histórico e cultural, preservando conhecimentos, tradições e formas de expressão transmitidas ao longo de gerações.</p>
 <p>Além do espanhol, do quíchua e do aimará, existem dezenas de línguas indígenas faladas por comunidades da Amazônia peruana. Muitas delas pertencem a grupos étnicos que mantêm costumes e tradições ancestrais. Atualmente, o governo peruano reconhece a importância dessa diversidade linguística e promove iniciativas voltadas para a preservação dos idiomas nativos e da identidade cultural de seus povos originários.</p>
 
+# Gastronomia
+
+<p>A gastronomia peruana é considerada uma das mais importantes e diversificadas do mundo. Ela reúne tradições indígenas e influências de diferentes povos que chegaram ao país ao longo da história, especialmente espanhóis, africanos, chineses e japoneses. Essa mistura cultural deu origem a diversos pratos que fazem parte da identidade do Peru.</p>
+
+## Ceviche
+
+<p>O ceviche é um dos pratos mais famosos da culinária peruana e um dos principais símbolos gastronômicos do país. É preparado tradicionalmente com peixe fresco marinado em suco de limão, acompanhado de cebola roxa, coentro e ají, uma variedade de pimenta muito utilizada no Peru. O prato possui sabor leve, ácido e picante e é reconhecido como Patrimônio Cultural da Nação. Além disso, o país possui uma data comemorativa dedicada ao ceviche.</p>
+
+## Lomo Saltado
+
+<p>O lomo saltado é um dos principais representantes da culinária chifa, resultado da fusão entre as tradições peruana e chinesa. O prato é preparado com tiras de carne bovina salteadas em fogo alto, geralmente acompanhadas de cebola, tomate e ají amarelo. É servido com batatas fritas e arroz, combinando ingredientes tradicionais do Peru com técnicas culinárias de origem chinesa.</p>
+
+## Outros pratos e ingredientes
+
+<p>A culinária peruana também se destaca pela grande variedade de ingredientes originários dos Andes. A batata é um dos principais exemplos, sendo cultivada na região há milhares de anos e possuindo milhares de variedades. Outros ingredientes importantes são a quinoa, o milho roxo e o ají amarelo.</p>
+
+Esses ingredientes estão presentes em pratos tradicionais como o ají de gallina, a causa limeña e a papa a la huancaína. A chicha morada, bebida preparada com milho roxo, também é bastante popular no país. Além disso, Lima, capital do Peru, é reconhecida internacionalmente por sua gastronomia e reúne restaurantes de destaque na culinária latino-americana.</p>
+
+## Pisco Sour
+
+<p>O pisco sour é uma das bebidas mais conhecidas do Peru e é considerado um dos principais símbolos da gastronomia do país. O coquetel é preparado com pisco, um destilado produzido a partir de uvas, além de suco de limão, xarope de açúcar e clara de ovo. Tradicionalmente, também recebe algumas gotas de amargo de angostura. A bebida é consumida em diferentes ocasiões e possui uma data comemorativa própria no calendário peruano.</p>
+
+<p>A gastronomia peruana, portanto, representa a diversidade cultural e histórica do país. A combinação de ingredientes nativos com técnicas e influências estrangeiras contribuiu para a criação de uma culinária única, reconhecida tanto no Peru quanto internacionalmente.</p>
+
+
 ##	Folclore
 
 <p>O folclore peruano é extremamente rico e reúne lendas, mitos, festas populares, crenças, danças e costumes transmitidos de geração em geração. Grande parte dessas manifestações tem origem nas civilizações pré-colombianas, especialmente entre os povos andinos, e foi preservada mesmo após a chegada dos colonizadores espanhóis.</p>
